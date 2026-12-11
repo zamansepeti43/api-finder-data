@@ -1,16 +1,16 @@
 {
   "product": "AGT Studio — API Finder Pro",
   "edition": "Premium",
-  "snapshotDate": "2026-12-10",
+  "snapshotDate": "2026-12-11",
   "updatesIncluded": true,
-  "providerCount": 98,
+  "providerCount": 99,
   "source": "pacocartones/free-llm-api-hub + mnfst/awesome-free-llm-apis",
   "sourceUrls": {
     "curated": "https://raw.githubusercontent.com/pacocartones/free-llm-api-hub/main/data/providers.json",
     "upstream": "https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/data.json"
   },
-  "sourceDatasetVersion": "2.15.0",
-  "sourceDatasetGenerated": "2026-12-04",
+  "sourceDatasetVersion": "2.16.0",
+  "sourceDatasetGenerated": "2026-12-11",
   "upstreamLastUpdated": "2026-11-15",
   "providers": [
     {
@@ -513,7 +513,7 @@
       "bestForTr": "Yapay zekâ API hizmeti",
       "official": "https://entrim.ai/llm-inference",
       "docs": "https://api.entrim.ai/v1",
-      "models": "Modeller için resmî siteye bakın",
+      "models": "zai-org/GLM-5.3; deepseek-ai/DeepSeek-V4.1-Flash-1017; zai-org/GLM-5.3-Flash; google/gemma-4-31B-it; openai/gpt-oss-120b",
       "whatItDoes": "One-time $10 in free credits for new users, claimed after a temporary $1 card authorization hold; usable on the serverless open-model API",
       "useCases": "Text AI, Image understanding, Embeddings",
       "whatItDoesTr": "Yapay zekâ API hizmeti. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur.",
@@ -2036,6 +2036,28 @@
       "useCases": "Text AI, Document OCR, Embeddings",
       "whatItDoesTr": "Dil modeli, OCR ve belge analizi. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur.",
       "useCasesTr": "Metin yapay zekâsı, Belge ve yazı okuma, Metin vektörleme"
+    },
+    {
+      "provider": "Vaaya",
+      "category": "Trial Credits",
+      "categoryTr": "Deneme Kredisi",
+      "summary": "Permanent free tier, no credit card",
+      "summaryTr": "Yapay zekâ API hizmeti. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur. Kota ve koşullar sağlayıcıya göre değişir.",
+      "compatible": "Varies",
+      "compatibleTr": "Değişken",
+      "verification": "Listed in secondary community dataset; verify current terms on the official site",
+      "verificationTr": "İkinci topluluk kaynağında listeleniyor; güncel koşulları resmî siteden kontrol edin",
+      "privacy": "Check the provider privacy policy for data retention and model-training terms.",
+      "privacyTr": "Veri saklama ve model eğitimi koşullarını sağlayıcının gizlilik politikasından kontrol edin.",
+      "bestFor": "Yapay zekâ API hizmeti",
+      "bestForTr": "Yapay zekâ API hizmeti",
+      "official": "https://vaaya.ai/free-llm-api/key",
+      "docs": "https://vaaya.ai/api/llm/v1",
+      "models": "openai/gpt-oss-120b:free; deepseek/deepseek-v4-flash:free; google/gemma-4-26b-a4b-it:free; openai/gpt-oss-20b:free",
+      "whatItDoes": "Permanent free tier, no credit card",
+      "useCases": "Text (reasoning), Text + Image",
+      "whatItDoesTr": "Yapay zekâ API hizmeti. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur.",
+      "useCasesTr": "Metin yapay zekâsı"
     },
     {
       "provider": "Vercel AI Gateway",
