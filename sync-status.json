@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T15:39:25.305Z",
+  "checkedAt": "2026-12-15T20:20:08.393Z",
   "status": "updated",
   "providerCount": 99,
   "verifiedCuratedProviderCount": 94,
@@ -7,5 +7,5 @@
   "curatedDatasetVersion": "2.16.0",
   "curatedDatasetGenerated": "2026-12-11",
   "upstreamLastUpdated": "2026-11-15",
-  "dataVersion": "2026.12.14-f46ed626"
+  "dataVersion": "2026.12.15-e4baa2d0"
 }
