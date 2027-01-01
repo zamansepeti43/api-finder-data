@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-31T07:57:26.938Z",
+  "checkedAt": "2027-01-01T08:20:36.373Z",
   "status": "updated",
-  "providerCount": 103,
+  "providerCount": 104,
   "verifiedCuratedProviderCount": 95,
-  "secondaryUpstreamProviderCount": 22,
+  "secondaryUpstreamProviderCount": 23,
   "curatedDatasetVersion": "2.17.0",
   "curatedDatasetGenerated": "2026-12-22",
-  "upstreamLastUpdated": "2026-11-15",
-  "dataVersion": "2026.12.31-cf4deff8"
+  "upstreamLastUpdated": "2026-12-31",
+  "dataVersion": "2027.01.01-16de707d"
 }

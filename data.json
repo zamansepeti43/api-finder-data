@@ -1,9 +1,9 @@
 {
   "product": "AGT Studio — API Finder Pro",
   "edition": "Premium",
-  "snapshotDate": "2026-12-31",
+  "snapshotDate": "2027-01-01",
   "updatesIncluded": true,
-  "providerCount": 103,
+  "providerCount": 104,
   "source": "pacocartones/free-llm-api-hub + mnfst/awesome-free-llm-apis",
   "sourceUrls": {
     "curated": "https://raw.githubusercontent.com/pacocartones/free-llm-api-hub/main/data/providers.json",
@@ -11,7 +11,7 @@
   },
   "sourceDatasetVersion": "2.17.0",
   "sourceDatasetGenerated": "2026-12-22",
-  "upstreamLastUpdated": "2026-11-15",
+  "upstreamLastUpdated": "2026-12-31",
   "providers": [
     {
       "provider": "AI Horde",
@@ -894,6 +894,28 @@
       "useCasesTr": "Metin yapay zekâsı"
     },
     {
+      "provider": "InferDex",
+      "category": "Trial Credits",
+      "categoryTr": "Deneme Kredisi",
+      "summary": "Permanent free models with no credit card required (email verification only)",
+      "summaryTr": "Yapay zekâ API hizmeti. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur. Kota ve koşullar sağlayıcıya göre değişir.",
+      "compatible": "Varies",
+      "compatibleTr": "Değişken",
+      "verification": "Listed in secondary community dataset; verify current terms on the official site",
+      "verificationTr": "İkinci topluluk kaynağında listeleniyor; güncel koşulları resmî siteden kontrol edin",
+      "privacy": "Check the provider privacy policy for data retention and model-training terms.",
+      "privacyTr": "Veri saklama ve model eğitimi koşullarını sağlayıcının gizlilik politikasından kontrol edin.",
+      "bestFor": "Yapay zekâ API hizmeti",
+      "bestForTr": "Yapay zekâ API hizmeti",
+      "official": "https://inferdex.dev/signup",
+      "docs": "https://inferdex.dev/v1",
+      "models": "inferdex/muse-ember-1.1:free",
+      "whatItDoes": "Permanent free models with no credit card required (email verification only)",
+      "useCases": "Text (reasoning)",
+      "whatItDoesTr": "Yapay zekâ API hizmeti. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur.",
+      "useCasesTr": "Metin yapay zekâsı"
+    },
+    {
       "provider": "Infomaniak AI Services",
       "category": "Trial Credits",
       "categoryTr": "Deneme Kredisi",
@@ -975,9 +997,9 @@
       "bestForTr": "Kod ve metin üretimi için model yönlendirme",
       "official": "https://app.kilo.ai/profile",
       "docs": "https://api.kilo.ai/api/gateway",
-      "models": "nvidia/nemotron-3-ultra-550b-a55b:free; nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free; openrouter/free; nvidia/nemotron-3.5-lightning:free; kilo-auto/free; nvidia/nemotron-3.5-super-vl:free; stealth/glyph-cluster",
+      "models": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free; openrouter/free; nvidia/nemotron-3.5-lightning:free; kilo-auto/free; nvidia/nemotron-3.5-super-vl:free; stealth/glyph-cluster",
       "whatItDoes": "Free models with no credit card and no API key required",
-      "useCases": "Text AI, Multimodal, Text (code)",
+      "useCases": "Multimodal, Text AI, Text (code)",
       "whatItDoesTr": "Kod ve metin üretimi için model yönlendirme. Yeni hesaplara deneme erişimi veya başlangıç kredisi sunulur.",
       "useCasesTr": "Metin yapay zekâsı"
     },
